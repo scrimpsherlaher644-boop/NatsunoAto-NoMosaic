@@ -1,0 +1,22 @@
+# 编译产物
+bin/
+obj/
+*.dll
+*.pdb
+*.user
+
+# 逆向工程产物：绝对不要提交
+BepInEx/
+interop/
+*.resS
+*.assets
+*.resource
+
+# 编辑器
+.vs/
+.idea/
+.vscode/
+
+# 系统
+Thumbs.db
+.DS_Store
